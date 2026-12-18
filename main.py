@@ -1,5 +1,6 @@
 """World's worst alarm clock vs an impossibly sleepy orange cat.
-Caption-free scene drawn with Pillow: the clock has tried everything."""
+Caption-free scene drawn with Pillow: the clock has tried everything —
+megaphone, frying pan, shaking bells — and the cat snoozes it with a paw."""
 
 from PIL import Image, ImageDraw
 import math, os
@@ -59,6 +60,7 @@ def heart_pts(cx, cy, size, rot_deg=0, squash=1.0):
     return pts
 
 def save(img):
+    # downscale the 2x canvas to the required 1024x1024 PNG
     os.makedirs("/output", exist_ok=True)
     img.resize((1024, 1024), Image.LANCZOS).convert("RGB").save(
         "/output/entry.png", optimize=True)
