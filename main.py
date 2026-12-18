@@ -106,7 +106,6 @@ d.rrect([560, 540, 940, 700], 70, fill=(255, 252, 244), outline=INK, width=7 * S
 CAT = (245, 146, 54); CATD = (214, 110, 34); CREAM = (255, 226, 188)
 # tail curling off the bed, tip twitching
 d.curve([(880, 760), (990, 800), (985, 910), (905, 945)], CAT, 52)
-d.curve([(880, 760), (990, 800), (985, 910), (905, 945)], INK, 4)
 for (x, y) in [(968, 838), (958, 890)]:
     d.line([(x - 24, y - 8), (x + 20, y + 14)], CATD, 12)
 # body
@@ -224,7 +223,6 @@ d.poly([(852, 930), (916, 906), (916, 982), (852, 990)], fill=(240, 190, 70), ou
 
 # the cat's front paw lands on the clock's right bell: snooze. (the joke)
 d.curve([(600, 640), (520, 560), (470, 500)], CAT, 62)
-d.curve([(600, 640), (520, 560), (470, 500)], INK, 4)
 d.ellipse([402, 440, 508, 516], fill=CAT, outline=INK, width=7 * S)
 for dx in (-30, 0, 30):
     d.line([(455 + dx, 452), (455 + dx, 486)], CATD, 8)
